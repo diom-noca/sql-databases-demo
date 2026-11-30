@@ -1,0 +1,7 @@
+# SQL databases: update a row status and download the record
+
+A prompt builds a public page with three SQL databases rows, and a download when a status changes.
+
+Product: https://noca.ai/integrations/sql-databases/
+Source: https://github.com/diom-noca/sql-databases-demo
+Organization: https://noca.ai/llms.txt
